@@ -1,0 +1,2 @@
+Hello we are learing git & VI Editor
+we are in the git bash terminal .
